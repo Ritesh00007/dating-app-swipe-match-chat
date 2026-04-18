@@ -1,0 +1,26 @@
+.feed-page { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 16px 0; }
+.feed-header { text-align: center; }
+.feed-header h1 { font-size: 28px; font-weight: 700; color: #222; }
+.feed-header p { color: #888; margin-top: 4px; }
+.profile-card { width: 100%; max-width: 380px; border-radius: 24px; overflow: hidden; box-shadow: 0 16px 48px rgba(0,0,0,0.12); background: #fff; }
+.card-photo { height: 480px; position: relative; display: flex; align-items: flex-end; }
+.card-photo-placeholder { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-60%); font-size: 80px; }
+.card-overlay { position: relative; z-index: 1; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%); width: 100%; color: #fff; }
+.card-overlay h2 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+.card-overlay p { font-size: 14px; opacity: 0.9; line-height: 1.4; }
+.card-actions { display: flex; justify-content: center; gap: 32px; padding: 20px; }
+.action-btn { width: 64px; height: 64px; border-radius: 50%; border: none; font-size: 24px; display: flex; align-items: center; justify-content: center; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+.action-btn:hover { transform: scale(1.1); }
+.action-btn.pass { background: #fff; color: #f44336; box-shadow: 0 4px 16px rgba(244,67,54,0.2); }
+.action-btn.like { background: linear-gradient(135deg, #e91e8c, #f06292); color: #fff; box-shadow: 0 4px 16px rgba(233,30,140,0.3); }
+.feed-loading { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 400px; gap: 16px; }
+.pulse { font-size: 60px; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+.feed-loading p { color: #888; font-size: 16px; }
+.no-profiles { text-align: center; padding: 60px 20px; }
+.no-profiles-icon { font-size: 64px; margin-bottom: 16px; }
+.no-profiles h2 { font-size: 22px; font-weight: 700; margin-bottom: 8px; color: #333; }
+.no-profiles p { color: #888; margin-bottom: 24px; }
+.refresh-btn { padding: 12px 28px; background: linear-gradient(135deg, #e91e8c, #f06292); color: #fff; border: none; border-radius: 24px; font-size: 16px; font-weight: 600; }
+.refresh-btn:hover { opacity: 0.9; }
+.feed-counter { color: #aaa; font-size: 13px; }
